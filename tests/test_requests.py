@@ -86,7 +86,7 @@ def test_invalid_request_type():
         validate_request(request)
 
 
-# Test 6: Check that a valid request status change is accepted
+# Test 5: Check that a valid request status change is accepted
 def test_valid_status_update():
 
     current_status = "pending"
